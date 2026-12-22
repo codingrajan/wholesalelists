@@ -1,0 +1,27 @@
+{
+  "name": "wholesalelists-repo",
+  "description": "Company-specific price lists for Shopify: price rules, CSV import and database. Unfinished; never run in a store.",
+  "private": true,
+  "license": "Apache-2.0",
+  "author": "Rajan Agarwal (https://github.com/codingrajan)",
+  "homepage": "https://github.com/codingrajan/wholesalelists",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codingrajan/wholesalelists.git"
+  },
+  "packageManager": "pnpm@11.24.0",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "test": "pnpm -r test",
+    "build": "pnpm -r build",
+    "test:e2e": "pnpm --filter wholesalelists test:e2e",
+    "test:db": "bash scripts/wholesalelists-migration-probe/run.sh . && bash scripts/wholesalelists-db-test/run.sh ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1"
+  }
+}

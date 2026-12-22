@@ -1,0 +1,30 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Rajan Agarwal
+# Shopify app configuration. client_id and application_url are filled by `shopify app config link`
+# once the Partners app exists.
+client_id = ""
+name = "WholesaleLists"
+embedded = true
+
+[access_scopes]
+# Exactly the 05-security-privacy.md §1 table — no scope here without a line there (M2 checklist;
+# tests/scopes.test.ts holds this file to the table).
+scopes = "read_products,read_companies,write_companies,read_customers,read_draft_orders,write_draft_orders,read_orders,write_discounts"
+
+[webhooks]
+api_version = "2025-10"
+
+  [[webhooks.subscriptions]]
+  uri = "/webhooks/app/uninstalled"
+  topics = ["app/uninstalled"]
+
+  [[webhooks.subscriptions]]
+  topics = ["app/scopes_update"]
+  uri = "/webhooks/app/scopes_update"
+
+  # The three GDPR compliance topics (customers/data_request, customers/redact, shop/redact) and
+  # the orders/companies topics are wired with their handlers in S12 — never subscribed before a
+  # real handler exists (05 §3: a stub 200 is a listed rejection reason).
+
+
+# [app_proxy] (/apps/wl) is configured in S6 with its signature verification.

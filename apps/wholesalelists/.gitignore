@@ -1,0 +1,10 @@
+/.cache
+/build
+/public/build
+.react-router/
+.shopify/*
+.shopify.lock
+/extensions/*/dist
+/extensions/*/generated
+/playwright-report
+/test-results

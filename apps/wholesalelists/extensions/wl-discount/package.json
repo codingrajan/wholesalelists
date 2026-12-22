@@ -1,0 +1,14 @@
+{
+  "name": "wl-discount",
+  "version": "0.0.1",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typegen": "shopify app function typegen",
+    "build": "shopify app function build"
+  },
+  "dependencies": {
+    "@shopify/shopify_function": "2.0.1"
+  }
+}

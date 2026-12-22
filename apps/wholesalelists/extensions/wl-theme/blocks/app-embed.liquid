@@ -1,0 +1,20 @@
+{% comment %}SPDX-License-Identifier: Apache-2.0 | Copyright 2026 Rajan Agarwal{% endcomment %}
+{% comment %}
+  WholesaleLists app embed (D-040). S0 stub: loads the storefront script and tells it whether the
+  visitor is a logged-in customer. Price suppression, checkout relabel and intercept arrive in S6b;
+  the price block and volume table app blocks in S6. The merchant enables this in the theme editor;
+  the app never writes the theme (no write_themes, 05 §1).
+{% endcomment %}
+<script
+  id="wl-embed-config"
+  type="application/json"
+>{"customer": {% if customer %}{{ customer.id | json }}{% else %}null{% endif %}}</script>
+
+{% schema %}
+{
+  "name": "WholesaleLists",
+  "target": "body",
+  "javascript": "wl-embed.js",
+  "settings": []
+}
+{% endschema %}

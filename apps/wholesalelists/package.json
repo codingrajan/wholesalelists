@@ -1,0 +1,48 @@
+{
+  "name": "wholesalelists",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "Rajan Agarwal (https://github.com/codingrajan)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/typecheck.mjs && react-router build && node scripts/build-function.mjs",
+    "dev": "shopify app dev",
+    "deploy": "shopify app deploy",
+    "start": "react-router-serve ./build/server/index.js",
+    "typecheck": "node scripts/typecheck.mjs",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "fixtures": "node --experimental-strip-types ../../fixtures/wholesalelists/generate.ts"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@react-router/dev": "7.18.2",
+    "@react-router/fs-routes": "7.18.2",
+    "@react-router/node": "7.18.2",
+    "@react-router/serve": "7.18.2",
+    "@shopify/app-bridge-react": "4.2.13",
+    "@shopify/shopify-app-react-router": "1.2.1",
+    "@shopify/shopify-app-session-storage-postgresql": "6.0.1",
+    "isbot": "5.2.2",
+    "pg": "8.23.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router": "7.18.2",
+    "vite-tsconfig-paths": "6.1.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@shopify/app-bridge-types": "0.7.2",
+    "@shopify/polaris-types": "1.0.1",
+    "@types/node": "22.20.4",
+    "@types/pg": "8.23.1",
+    "@types/react": "18.3.31",
+    "@types/react-dom": "18.3.7",
+    "typescript": "5.9.3",
+    "vite": "7.3.6",
+    "vitest": "3.2.7"
+  }
+}

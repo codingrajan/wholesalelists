@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please credit it as below."
+title: "WholesaleLists"
+abstract: "Company-specific price lists for Shopify: price rules, CSV import and database. Unfinished; never run in a store."
+type: software
+authors:
+  - family-names: Agarwal
+    given-names: Rajan
+    alias: codingrajan
+repository-code: "https://github.com/codingrajan/wholesalelists"
+license: Apache-2.0
+date-released: 2026-12-22
+version: 0.1.0

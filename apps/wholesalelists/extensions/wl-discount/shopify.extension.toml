@@ -1,0 +1,20 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Rajan Agarwal
+api_version = "2026-07"
+
+[[extensions]]
+name = "t:name"
+handle = "wl-discount"
+type = "function"
+description = "t:description"
+
+  # Product class only: company list prices and volume breaks are per-line (D-012). The
+  # price-list snapshot this reads arrives in S1 (spike) / S5 (publisher).
+  [[extensions.targeting]]
+  target = "cart.lines.discounts.generate.run"
+  input_query = "src/cart_lines_discounts_generate_run.graphql"
+  export = "cart-lines-discounts-generate-run"
+
+  [extensions.build]
+  command = ""
+  path = "dist/function.wasm"

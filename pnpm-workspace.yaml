@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Rajan Agarwal
+packages:
+  - "apps/*"
+allowBuilds:
+  '@biomejs/biome': true
+  esbuild: true
+  unrs-resolver: true

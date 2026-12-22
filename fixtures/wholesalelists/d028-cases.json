@@ -1,0 +1,41 @@
+{
+  "rule": "D-028 percentage price rule, paisa-exact",
+  "cases": [
+    {
+      "name": "780 −35% = 507.00 (D-028 named case; never 510)",
+      "base": "780.00",
+      "pct": "35",
+      "expected": "507.00"
+    },
+    {
+      "name": "base moves 780 → 800, same −35% rule recomputes to 520.00",
+      "base": "800.00",
+      "pct": "35",
+      "expected": "520.00"
+    },
+    {
+      "name": "1249 −20% = 999.20",
+      "base": "1249.00",
+      "pct": "20",
+      "expected": "999.20"
+    },
+    {
+      "name": "450 −12.5% = 393.75 (fractional percent)",
+      "base": "450.00",
+      "pct": "12.5",
+      "expected": "393.75"
+    },
+    {
+      "name": "36.40 −25% = 27.30 (paise in the base)",
+      "base": "36.40",
+      "pct": "25",
+      "expected": "27.30"
+    },
+    {
+      "name": "2000 −0% = 2000.00 (identity)",
+      "base": "2000.00",
+      "pct": "0",
+      "expected": "2000.00"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+company_ref,name,contact_email,city,state,price_list,min_order_value,approval_hold
+C001,Krishna Home Furnishings Enterprises,purchase@krishna-home-furnishings-enterprises.example,Lucknow,Uttar Pradesh,Distributor A,,no
+C002,Laxmi Decor & Sons,purchase@laxmi-decor-sons.example,Ludhiana,Punjab,Distributor B,50000,yes
+C003,Sagar Linen House Pvt Ltd,purchase@sagar-linen-house-pvt-ltd.example,Kochi,Kerala,Hotel chains,,no
+C004,Navkar Traders Enterprises,purchase@navkar-traders-enterprises.example,Panipat,Haryana,Retail partners,41000,no
+C005,Mahalaxmi Decor,purchase@mahalaxmi-decor.example,Panipat,Haryana,Institutional,49000,no
+C006,Ganesh Home Furnishings,purchase@ganesh-home-furnishings.example,Bengaluru,Karnataka,Export desk,,no
+C007,Shree Hospitality Supplies,purchase@shree-hospitality-supplies.example,Coimbatore,Tamil Nadu,Distributor A,,no
+C008,Navkar Textiles LLP,purchase@navkar-textiles-llp.example,Kochi,Kerala,Distributor B,,no
+C009,Sai Hospitality Supplies & Sons,purchase@sai-hospitality-supplies-sons.example,Kolkata,West Bengal,Hotel chains,26000,no
+C010,Balaji Hospitality Supplies & Sons,purchase@balaji-hospitality-supplies-sons.example,Ludhiana,Punjab,Retail partners,,no
+C011,Krishna Linen House & Sons,purchase@krishna-linen-house-sons.example,Pune,Maharashtra,Institutional,15000,no
+C012,Krishna Hospitality Supplies Enterprises,purchase@krishna-hospitality-supplies-enterprises.example,Jaipur,Rajasthan,Export desk,,no
+C013,Krishna Fabrics & Sons,purchase@krishna-fabrics-sons.example,Coimbatore,Tamil Nadu,Distributor A,,no
+C014,Sai Handloom Pvt Ltd,purchase@sai-handloom-pvt-ltd.example,Indore,Madhya Pradesh,Distributor B,35000,no
+C015,Balaji Linen House Pvt Ltd,purchase@balaji-linen-house-pvt-ltd.example,Coimbatore,Tamil Nadu,Hotel chains,12000,no
+C016,Sagar Handloom,purchase@sagar-handloom.example,Ludhiana,Punjab,Retail partners,,no
+C017,Krishna Fabrics LLP,purchase@krishna-fabrics-llp.example,Kochi,Kerala,Institutional,,no
+C018,Ganesh Handloom Enterprises,purchase@ganesh-handloom-enterprises.example,Ludhiana,Punjab,Export desk,22000,no
+C019,Balaji Decor,purchase@balaji-decor.example,Kochi,Kerala,Distributor A,,no
+C020,Om Traders Pvt Ltd,purchase@om-traders-pvt-ltd.example,Kolkata,West Bengal,Distributor B,,yes
+C021,Shree Traders Pvt Ltd,purchase@shree-traders-pvt-ltd.example,Kochi,Kerala,Hotel chains,,yes
+C022,Navkar Fabrics Pvt Ltd,purchase@navkar-fabrics-pvt-ltd.example,Coimbatore,Tamil Nadu,Retail partners,,no
+C023,Balaji Hospitality Supplies LLP,purchase@balaji-hospitality-supplies-llp.example,Bengaluru,Karnataka,Institutional,,no
+C024,Navkar Traders,purchase@navkar-traders.example,Bengaluru,Karnataka,Export desk,31000,no
+C025,Balaji Traders Enterprises,purchase@balaji-traders-enterprises.example,Ludhiana,Punjab,Distributor A,45000,no
+C026,Om Fabrics Enterprises,purchase@om-fabrics-enterprises.example,Pune,Maharashtra,Distributor B,,no
+C027,Om Textiles & Sons,purchase@om-textiles-sons.example,Kochi,Kerala,Hotel chains,16000,no
+C028,Ganesh Hospitality Supplies Pvt Ltd,purchase@ganesh-hospitality-supplies-pvt-ltd.example,Lucknow,Uttar Pradesh,Retail partners,,no
+C029,Om Hospitality Supplies & Sons,purchase@om-hospitality-supplies-sons.example,Bengaluru,Karnataka,Institutional,,no
+C030,Ganesh Linen House LLP,purchase@ganesh-linen-house-llp.example,Lucknow,Uttar Pradesh,Export desk,,no
+C031,Jai Traders & Sons,purchase@jai-traders-sons.example,Kolkata,West Bengal,Distributor A,16000,no
+C032,Mahalaxmi Hospitality Supplies Enterprises,purchase@mahalaxmi-hospitality-supplies-enterprises.example,Indore,Madhya Pradesh,Distributor B,,no
+C033,Balaji Handloom & Sons,purchase@balaji-handloom-sons.example,Bengaluru,Karnataka,Hotel chains,,no
+C034,Ganesh Fabrics LLP,purchase@ganesh-fabrics-llp.example,Lucknow,Uttar Pradesh,Retail partners,,no
+C035,Krishna Traders LLP,purchase@krishna-traders-llp.example,Coimbatore,Tamil Nadu,Institutional,33000,no
+C036,Krishna Handloom,purchase@krishna-handloom.example,Ahmedabad,Gujarat,Export desk,22000,no
+C037,Om Linen House LLP,purchase@om-linen-house-llp.example,Ahmedabad,Gujarat,Distributor A,35000,no
+C038,Om Handloom LLP,purchase@om-handloom-llp.example,Coimbatore,Tamil Nadu,Distributor B,,no
+C039,Sai Handloom Enterprises,purchase@sai-handloom-enterprises.example,Bengaluru,Karnataka,Hotel chains,,no
+C040,Sai Fabrics & Sons,purchase@sai-fabrics-sons.example,Kolkata,West Bengal,Retail partners,36000,no
+C041,Mahalaxmi Handloom & Sons,purchase@mahalaxmi-handloom-sons.example,Kolkata,West Bengal,Institutional,,no
+C042,Jai Textiles,purchase@jai-textiles.example,Bengaluru,Karnataka,Export desk,,no
+C043,Jai Linen House,purchase@jai-linen-house.example,Surat,Gujarat,Distributor A,,no
+C044,Jai Traders LLP,purchase@jai-traders-llp.example,Kolkata,West Bengal,Distributor B,,no
+C045,Ganesh Linen House Enterprises,purchase@ganesh-linen-house-enterprises.example,Kochi,Kerala,Hotel chains,,no
+C046,Ganesh Fabrics Enterprises,purchase@ganesh-fabrics-enterprises.example,Indore,Madhya Pradesh,Retail partners,,no
+C047,Krishna Decor,purchase@krishna-decor.example,Ludhiana,Punjab,Institutional,,yes
+C048,Balaji Linen House Enterprises,purchase@balaji-linen-house-enterprises.example,Indore,Madhya Pradesh,Export desk,,no
+C049,Navkar Linen House Enterprises,purchase@navkar-linen-house-enterprises.example,Surat,Gujarat,Distributor A,,no
+C050,Navkar Handloom LLP,purchase@navkar-handloom-llp.example,Panipat,Haryana,Distributor B,,no
+C051,Annapurna Linen House Enterprises,purchase@annapurna-linen-house-enterprises.example,Lucknow,Uttar Pradesh,Hotel chains,35000,no
+C052,Shree Traders & Sons,purchase@shree-traders-sons.example,Panipat,Haryana,Retail partners,47000,no
+C053,Annapurna Linen House & Sons,purchase@annapurna-linen-house-sons.example,Ahmedabad,Gujarat,Institutional,39000,no
+C054,Balaji Decor Enterprises,purchase@balaji-decor-enterprises.example,Jaipur,Rajasthan,Export desk,,no
+C055,Ganesh Textiles & Sons,purchase@ganesh-textiles-sons.example,Bengaluru,Karnataka,Distributor A,,no
+C056,Shree Textiles,purchase@shree-textiles.example,Pune,Maharashtra,Distributor B,,no
+C057,Sai Traders Pvt Ltd,purchase@sai-traders-pvt-ltd.example,Kolkata,West Bengal,Hotel chains,,no
+C058,Jai Linen House & Sons,purchase@jai-linen-house-sons.example,Lucknow,Uttar Pradesh,Retail partners,,no
+C059,Om Traders LLP,purchase@om-traders-llp.example,Kolkata,West Bengal,Institutional,16000,no
+C060,Om Hospitality Supplies Enterprises,purchase@om-hospitality-supplies-enterprises.example,Kochi,Kerala,Export desk,,no
