@@ -1,6 +1,6 @@
 # WholesaleLists
 
-An unfinished Shopify app that gives each wholesale customer their own price list. Created by
+An unfinished Shopify app for giving each wholesale customer their own price list. Created by
 [Rajan Agarwal](https://github.com/codingrajan).
 
 > **This has never run in a Shopify store.** The checkout discount function is a placeholder that changes no prices, and the
@@ -12,11 +12,13 @@ An unfinished Shopify app that gives each wholesale customer their own price lis
   with minimum quantities, order steps and minimum order value (`apps/wholesalelists/shared/pricing`). No screen sets the minimum order value
   yet.
 - **Price lists:** admin screens and database code to create and edit them, with every change logged
-- **CSV import:** one list at a time, or a grid with one column per company. It shows a plan before it writes anything.
+- **CSV import:** one list at a time. It shows a plan before it writes anything. Importing a grid with one column per company
+  is written too, but it needs companies, which cannot be added yet.
 - **Database:** tables and access rules that keep shops apart
 
 ## What is not built or not proven
 
+- **Companies cannot be added, so a price list cannot be given to a customer yet.**
 - Prices in the shop and at checkout, volume breaks, company sign-up, order approval and billing
 - Shopify's required privacy webhooks for customer and shop data
 - The admin and import screens have never been seen inside Shopify's admin
